@@ -6,16 +6,14 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.TextView
 import androidx.appcompat.app.AppCompatActivity
-import com.example.myapplication.R // <- INI KUNCINYA BIAR 'R' GAK MERAH LAGI
+import com.example.myapplication.R
 
 class MainActivity : AppCompatActivity() {
-// ... (biarkan sisa kode di bawahnya tetap sama)
 
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
 
-        // Mengenalkan komponen XML ke Kotlin (FindViewById)
         val etAlas = findViewById<EditText>(R.id.et_alas)
         val etTinggi = findViewById<EditText>(R.id.et_tinggi)
         val btnHitungSegitiga = findViewById<Button>(R.id.btn_hitung_segitiga)

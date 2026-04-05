@@ -10,6 +10,11 @@ android {
         }
     }
 
+    // NAH INI DIA KODENYA BUAT NYALAIN VIEWBINDING
+    buildFeatures {
+        viewBinding = true
+    }
+
     defaultConfig {
         applicationId = "com.example.myapplication"
         minSdk = 24

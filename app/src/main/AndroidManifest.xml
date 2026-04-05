@@ -13,13 +13,21 @@
         android:theme="@style/Theme.MyApplication">
 
         <activity
-            android:name=".tugas1.MainActivity"
+            android:name=".tugas2.WelcomeActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".tugas2.Tugas2Activity"
             android:exported="true">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+
+        <activity
+            android:name=".tugas1.MainActivity"
+            android:exported="false" />
 
     </application>
 
